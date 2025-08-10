@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HWM Motors Pakistan</title>
+  
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 50px;
+    background-color: #000;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.carousel-caption {
+
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+    width: 100%;
+}
+
+#home {
+    margin-top: -60px;
+    margin-bottom: -60px;
+}
+
+.logo {
+    font-size: 13px;
+    display: flex;
+    padding-top: 5px;
+    padding-left: 0px;
+    align-items: center;
+}
+
+.logo img {
+    width: 150px;
+    height: 70px;
+    margin-right: 5px;
+    padding-bottom: 5px;
+    padding-left: 20px
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.5s;
+}
+
+nav a:hover {
+    color: #fa5;
+}
+
+nav ul li::after {
+    width: 0%;
+    height: 2px;
+    background-color: #fa5;
+    margin: auto;
+    display: block;
+    transition: 0.5s;
+    content: '';
+}
+
+nav ul li:hover::after {
+    width: 100%;
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    height: 550px;
+    overflow: hidden;
+}
+
+.slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider-text {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    background: #fff;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 10px 10px 17px black;
+    overflow: hidden;
+    width: 300px;
+    text-align: center;
+    margin-bottom: -90px;
+
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.card p {
+    color: #555;
+}
+
+.card button {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    margin: 10px 0 20px;
+    cursor: pointer;
+}
+
+
+
+.services-container {
+    width: 90%;
+    margin: 60px auto;
+    background-color: #1a1a1a;
+    display: flex;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.services-text {
+    flex: 1;
+    padding: 40px;
+}
+
+.services-text h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #f0c040;
+}
+
+.services-text p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #fff;
+}
+
+.services-list p {
+    font-size: 16px;
+    margin: 10px 0;
+    color: #fff;
+}
+
+.services-image {
+    flex: 1;
+    background-color: #000;
+}
+
+.services-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+#pricing {
+    margin-top: -135px;
+}
+
+.pricing-section {
+    padding: 60px 40px;
+    color: #fff;
+    background: linear-gradient(90deg, rgba(90, 73, 73, 1) 0%, rgba(255, 25, 25, 1) 100%);
+    text-align: center;
+    border-radius: 20px;
+
+}
+
+.pricing-section h2 {
+    color: #fa5;
+    margin-bottom: 30px;
+    font-size: 40px;
+
+}
+
+.pricing-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-around;
+}
+
+.pricing-card {
+    background-color: #1a1a1a;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 30%;
+    max-width: 300px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-8px);
+}
+
+.pricing-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.pricing-card h3 {
+    margin: 20px 0 10px;
+    font-size: 22px;
+    color: #fff;
+}
+
+.pricing-card button {
+    margin-bottom: 20px;
+    padding: 10px 25px;
+    background-color: #fa5;
+    color: #222;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.pricing-card button:hover {
+    background-color: #222;
+    color: #fa5;
+}
+
+.pricing-card p {
+    font-size: 16px;
+    color: #ccc;
+    margin: 10px 0;
+}
+
+
+
+
+.about-us-section {
+    margin-top: -70px;
+    border-radius: 15px;
+    background-color: #0e0e0e;
+    color: #fff;
+    padding: 80px 50px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.about-us-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-us-image {
+    flex: 1;
+}
+
+.about-us-image img {
+    width: 100%;
+    border-radius: 14px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+    object-fit: cover;
+}
+
+.about-us-section {
+    background-image: url('https://i.pinimg.com/736x/79/5c/27/795c273cdbeb7e6e01ce037ed5ab7e36.jpg');
+    background-size: cover;
+    padding: 70px 50px;
+    color: #fff;
+}
+
+.about-us-text {
+    flex: 1;
+}
+
+.about-us-text h2 {
+    font-size: 43px;
+    color: #ffcd44;
+    margin-bottom: 15px;
+}
+
+.about-us-text .tagline {
+    font-size: 18px;
+    color: #aaa;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+.about-us-text p {
+    font-size: 16px;
+    color: #e2e2e2;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.about-us-text ul {
+    margin-top: 10px;
+    margin-bottom: 25px;
+    padding-left: 20px;
+}
+
+.about-us-text ul li {
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: #ddd;
+}
+
+.about-us-btn {
+    padding: 12px 30px;
+    background-color: #ffc72e;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.about-us-btn:hover {
+    background-color: #d6a700;
+}
+
+.contact-section {
+    margin-top: -60px;
+    background-image: linear-gradient(to right, rgb(27, 24, 24), rgb(255, 23, 23));
+    border-radius: 15px;
+    padding: 80px 50px;
+    background-color: #0e0e0e;
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.contact-container {
+    display: flex;
+    max-width: 1200px;
+    margin: auto;
+    gap: 50px;
+}
+
+.contact-map {
+    flex: 1;
+    height: 500px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.contact-details-form {
+    flex: 1;
+}
+
+.contact-details-form h2 {
+    font-size: 36px;
+    color: #f0c040;
+    margin-bottom: 10px;
+}
+
+.contact-details-form p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.contact-details-form ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.contact-details-form ul li {
+    margin-bottom: 10px;
+    color: #ddd;
+    font-size: 15px;
+}
+
+.contact-details-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-details-form input,
+.contact-details-form textarea {
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    background-color: #1a1a1a;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.contact-details-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact-details-form button {
+    padding: 12px;
+    background-color: #f0c040;
+    color: #000;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact-details-form button:hover {
+    background-color: #d6a000;
+}
+
+
+
+.site-footer {
+    background-color: #0e0e0e;
+    color: #ccc;
+    padding: 60px 40px 30px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-col h2 {
+    color: #f0c040;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.footer-col h3 {
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-col p,
+.footer-col li,
+.footer-col a {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col a:hover {
+    color: #fa5;
+}
+
+.footer-col ul li::after {
+    background-color: #fa5;
+    width: 100%;
+    height: 3px;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #777;
+}
+
+
+
+
+
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+    font-size: 18px;
+}
+
+section {
+    padding: 80px 40px;
+    background: #fff;
+}
+</style>
+
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" />
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVHOwEqP4tv_S8xuG1eQWKv8nOHIIhfcSJ8g&s"
+       alt="Car Logo" />
+      <h3>HWM MOTORS</h3>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home">
+    <div id="carouselExampleCaptions" class="carousel slide">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://wallpapers.com/images/featured/ferrari-cglqdk3qgwuhk35k.jpg" class="d-block w-100"
+            alt="..." />
+          <div class="carousel-caption d-none d-md-block">
+            <h2>Drive Your Dream's</h2>
+            <p>Focused On Aesthetic Driving Dynamics</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://s1.cdn.autoevolution.com/images/news/bmw-m8-in-birch-green-looks-like-a-lion-in-a-cage-during-stunning-studio-shoot-144517_1.jpg"
+            class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block">
+            <h2>BMW M8</h2>
+            <p>Lighting The Way To Dynamic Progress</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://i.ytimg.com/vi/bt4XBxrnHH4/maxresdefault.jpg" class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block">
+            <h2>BUGATTI CHIRON</h2>
+            <p>
+              A Hypercar Known For Its Exceptional Performance And Luxurious
+              Features.
+            </p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+  <div class="cards">
+    <div class="card">
+      <img src="https://robbreport.com/wp-content/uploads/2018/08/lamborghini-aventador-s-roadster-1.jpg"
+        alt="Lamborghini" />
+      <h3>Lamborghini Aventador</h3>
+      <p>Price: $393,695</p>
+      <button>View More</button>
+    </div>
+    <div class="card">
+      <img
+        src="https://imgd.aeplcdn.com/664x374/cw/ec/21101/Ferrari-488-Left-Front-Three-Quarter-61999.jpg?v=201711021421&q=80"
+        alt="Ferrari" />
+      <h3>Ferrari 488</h3>
+      <p>Price: $262,647</p>
+      <button>View More</button>
+    </div>
+    <div class="card">
+      <img src="https://cdn.dicklovett.co.uk/uploads/new_vehicle/4_161_f.jpg?v=1736960629" alt="BMW" />
+      <h3>BMW M8</h3>
+      <p>Price: $130,000</p>
+      <button>View More</button>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="services-container">
+      <div class="services-text">
+        <h1>Premium Car Services</h1>
+        <p>
+          We provide top-notch services for luxury and sports cars. From
+          regular maintenance to custom upgrades, our team ensures your car
+          stays in peak condition.
+        </p>
+        <div class="services-list">
+          <p>1. Performance Tuning</p>
+          <p>2. Engine Diagnostics</p>
+          <p>3. Interior Detailing</p>
+          <p>4. Car Wraps & Customization</p>
+        </div>
+      </div>
+      <div class="services-image">
+        <img src="https://cdn.motor1.com/images/mgl/Qe3Qj0/s1/4x3/ferrari-12cilindri.webp" alt="Car Service" />
+      </div>
+    </div>
+
+    <div class="services-container">
+      <div class="services-image">
+        <img src="https://www.shutterstock.com/image-photo/mechanics-using-tools-fix-car-600nw-2490496777.jpg"
+          alt="Luxury Maintenance" />
+      </div>
+
+      <div class="services-text">
+        <h1>Luxury Maintenance Solutions</h1>
+        <p>
+          Experience elite care for your luxury vehicle. Our facility is
+          equipped with cutting-edge tools and certified specialists to handle
+          every aspect of high-performance cars with precision.
+        </p>
+        <div class="services-list">
+          <p>1. Scheduled Maintenance</p>
+          <p>2. Brake & Suspension Upgrades</p>
+          <p>3. Ceramic Coating</p>
+          <p>4. Climate-Controlled Storage</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="services-container">
+      <div class="services-text">
+        <h1>Exclusive Detailing Packages</h1>
+        <p>
+          Treat your car to a full spa experience. Our exclusive detailing
+          packages restore your vehicle’s shine, protect its finish, and give
+          it a showroom look that lasts.
+        </p>
+        <div class="services-list">
+          <p>1. Deep Interior Cleaning</p>
+          <p>2. Exterior Polishing & Wax</p>
+          <p>3. Headlight Restoration</p>
+          <p>4. Paint Protection Film (PPF)</p>
+        </div>
+      </div>
+
+      <div class="services-image">
+        <img src="https://www.shutterstock.com/image-photo/car-detailing-polishing-concept-hands-600nw-1703968147.jpg"
+          alt="Car Detailing" />
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="pricing-section">
+      <h2>Pricing Of Our Top Car Deals</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <img
+            src="data:image/jpeg;base64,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"
+            alt="car 1">
+          <h3>Lamborghini Huracán EVO</h3>
+          <p><b>Price:</b> $230,000</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="pricing-card">
+          <img
+            src="https://images.unsplash.com/photo-1570280406792-bf58b7c59247?q=80&w=1462&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="car 2">
+          <h3>Lamborghini Sian</h3>
+          <p><b>Price:</b> $2,600,000</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="pricing-card">
+          <img
+            src="https://www.tuningblog.eu/wp-content/uploads/2023/02/BMW-M5-Competition-F90-LCI-Rampon-Performance-Stage-4-Tuning-19.jpg"
+            alt="car 3">
+          <h3>BMW M5 CS</h3>
+          <p><b>Price:</b> $150,000</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="pricing-card">
+          <img
+            src="https://images.unsplash.com/photo-1614200179396-2bdb77ebf81b?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="car 4">
+          <h3>Ferrari F8 Tributo</h3>
+          <p><b>Price:</b> $290,000</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="pricing-card">
+          <img src="https://i.ytimg.com/vi/-QC3VuwMOSA/maxresdefault.jpg" alt="car 5">
+          <h3>Ferrari FXX-K Evo</h3>
+          <p><b>Price:</b> $4,100,000</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="pricing-card">
+          <img
+            src="https://media.istockphoto.com/id/824121584/photo/audi-r8.jpg?s=612x612&w=0&k=20&c=mRDZjT5OboBkqp4GH7KPvkCA02dfDgZxAlyz4ozGcf8="
+            alt="car 6">
+          <h3>Audi R8 V10</h3>
+          <p><b>Price:</b> $180,000</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="pricing-card">
+          <img
+            src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="car 7">
+          <h3>Mercedes-AMG GT</h3>
+          <p><b>Price:</b> $370,000</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="pricing-card">
+          <img src="https://cdn.motor1.com/images/mgl/P30BKG/s1/mercedes-amg-one-for-sale.jpg" alt="car 8">
+          <h3>Mercedes-AMG ONE</h3>
+          <p><b>Price:</b> $2,720,000</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="pricing-card">
+          <img src="https://brookcarrent.ae/wp-content/uploads/2024/12/dsc09539.jpg" alt="car 9">
+          <h3>Mercedes-AMG G 63</h3>
+          <p><b>Price:</b> $186,000</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="pricing-card">
+          <img
+            src="https://www.motortrend.com/uploads/sites/11/2019/10/The_2020_BMW_M8_Gran_Coupe_Competition_61.jpg?w=768&width=768&q=75&format=webp"
+            alt="car 10">
+          <h3>BMW M8 Coupe</h3>
+          <p><b>Price:</b> $147,000</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="pricing-card">
+          <img
+            src="https://www.mclarennorthjersey.com/imagetag/572/3/l/Used-2022-McLaren-720S-Spider-Performance-1707325669.jpg"
+            alt="car 11">
+          <h3>McLaren 720 S</h3>
+          <p><b>Price:</b> $400,000</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="pricing-card">
+          <img
+            src="data:image/jpeg;base64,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"
+            alt="car 12">
+          <h3>Porsche 911 Turbo S</h3>
+          <p><b>Price:</b> $295,000</p>
+          <button>Buy Now</button>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about-us-section">
+      <div class="about-us-container">
+        <div class="about-us-text">
+          <h2>Experience the Power Behind HWM Motors:</h2>
+          <p class="tagline">Luxury in Motion, Precision in Service</p>
+
+          <p>
+            HWM Motors is a leading name in the luxury and performance
+            automotive industry in Pakistan. With years of experience in
+            dealing with elite car brands like Lamborghini, Ferrari, Porsche,
+            BMW, and Mercedes, we bring style, speed, and sophistication under
+            one roof.
+          </p>
+
+          <p>
+            At HWM Motors, we specialize in selling premium vehicles, offering
+            expert car detailing, and providing certified servicing for
+            high-performance cars. Our mission is simple: deliver the finest
+            cars with unmatched service quality.
+          </p>
+
+          <ul>
+            <li>Over 10 years of luxury automotive experience</li>
+            <li>Authorized Service Professionals</li>
+            <li>Customization & Detailing Services</li>
+            <li>Nationwide Delivery & Test Drives</li>
+          </ul>
+
+          <button class="about-us-btn">Learn More</button>
+        </div>
+
+        <div class="about-us-image">
+          <img
+            src="https://img.freepik.com/premium-photo/red-black-lamborghini-huracan-gtb-with-smoke-background_796580-3419.jpg"
+            alt="Luxury Car Showroom" />
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="contact-section">
+      <div class="contact-container">
+        <div class="contact-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1794.7540492040284!2d67.065707896793!3d24.985340504760053!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb3417976528857%3A0x512efd19c4340170!2sPower%20House%20Chowrangi!5e1!3m2!1sen!2s!4v1746030729681!5m2!1sen!2s"
+            width="100%" height="100%" style="border: 0" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+
+        <div class="contact-details-form">
+          <h2>Contact Us</h2>
+          <p>
+            Have a question or want to schedule a visit? We're here to assist
+            you.
+          </p>
+
+          <ul>
+            <li><strong>Phone:</strong> +92 300 1234567</li>
+            <li><strong>Email:</strong> info@hwmmotors.com</li>
+            <li><strong>Location:</strong> Power House Chowrangi, North Karachi </li>
+          </ul>
+
+          <form>
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <footer class="site-footer">
+    <div class="footer-container">
+
+      <div class="footer-col">
+        <h2>HWM Motors</h2>
+        <p>Delivering luxury, performance, and prestige. Discover your dream car with HWM Motors.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p> Power House Chowrangi, North Karachi</p>
+        <p> +92 300 1234567</p>
+        <p> info@hwmmotors.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 HWM Motors. All Rights Reserved.Made by Huzaifa Ayaz.</p>
+    </div>
+  </footer>
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HWM MOTORS</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      
+      height: 100vh;
+      color: rgb(0, 0, 0);
+    }
+
+.swal2-confirm {
+  border-radius: 6px !important; 
+  width:100px ;
+}
+
+
+
+    /* Navbar */
+    .navbar {
+      background: black;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 30px;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+}
+
+.logo-img {
+  height: 40px;     
+  width: 120px;
+  height: 60px;
+margin-left: -20px;
+  margin-right: 5px;
+}
+
+
+    .nav-menu {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-menu li {
+      font-size: 18px;
+      position: relative;
+    }
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 5px;
+  transition: color 0.4s ease;
+}
+
+.nav-menu a::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 0%;
+  height: 2px;
+  background-color: #ff952b; /* underline color */
+  transition: width 0.5s ease;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+.nav-menu a:hover {
+  color: #ff952b; 
+}
+
+
+    /* Dropdown */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 30px;
+      background: rgba(0, 0, 0, 0.8);
+      padding: 10px 0;
+      border-radius: 5px;
+      min-width: 150px;
+      list-style:none;
+    }
+
+    .dropdown-content a {
+      display: block;
+      padding: 5px 20px;
+      color: white;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Auth buttons */
+    .auth-buttons a button {
+      margin-left: 10px;
+      padding: 8px 15px;
+      background: transparent;
+      color: white;
+      border: 1px solid white;
+      cursor: pointer;
+      border-radius: 4px;
+      width: 100px;
+    }
+
+    .auth-buttons a button:hover {
+      color: #ff952b;
+      border: 1px solid #ff952b;
+
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      margin-top: 150px;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      font-weight: bold;
+      margin-top: 350px;
+      color: rgb(205, 205, 205);
+      margin-bottom: 0px;
+    
+    }
+
+    .hero p {
+      font-size: 23px;
+      font-weight: 400;
+      color: white;
+    margin-top: 0px
+      
+    }
+
+#bg-video {
+     position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1;
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+  <div class="logo">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVHOwEqP4tv_S8xuG1eQWKv8nOHIIhfcSJ8g&s" alt="Img not found" class="logo-img">
+    HWM MOTORS
+  </div>
+  <video id="bg-video" autoplay muted loop playsinline>
+    <source src="./video/260336.mp4" type="video/mp4">
+    Your browser does not support HTML5 video.
+</video>
+
+
+  <ul class="nav-menu">
+    <li><a href="#" id="home-btn">Home</a></li>
+    <li class="dropdown">
+      <a href="#">Services</a>
+      <ul class="dropdown-content">
+        <li><a href="#">Buy a Car</a></li>
+        <li><a href="#">Sell a Car</a></li>
+        <li><a href="#">Car Services</a></li>
+      </ul>
+    </li>
+    <li><a href="#" id="about-btn">About</a></li>
+    <li><a href="#" id="contact-btn">Contact</a></li>
+  </ul>
+
+  <div class="auth-buttons">
+    <a href="login.html"><button>Login</button></a>
+    <a href="signup.html"><button>Sign Up</button></a>
+  </div>
+</div>
+
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>We Buy, Sell & Service Cars</h1>
+    <p>Your one-stop solution for automotive excellence.</p>
+  </div>
+
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>

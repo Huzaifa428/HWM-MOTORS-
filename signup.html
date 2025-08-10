@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+  <div class="close-btn" onclick="goBack()">×</div>
+
+
+    <h2>Sign Up</h2>
+    <form>
+  
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" placeholder="Enter Your Email..." required id="semail"/>
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" placeholder="••••••••" required id="spass"/>
+      </div>
+      <button type="submit" id="sbtn" class="btn">Signup</button>
+    </form>
+    <div class="toggle-link">
+      Already have an account? <a href="login.html">Sign In</a>
+    </div>
+  </div>
+  <script>
+  function goBack() {
+    window.history.back(); 
+  }
+
+</script>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
